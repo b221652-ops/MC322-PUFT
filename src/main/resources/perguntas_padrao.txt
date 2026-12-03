@@ -1,0 +1,43 @@
+# Banco de perguntas padrão do Puft!
+# Formato: TIPO|id|CATEGORIA|DIFICULDADE|pontosBase|enunciado|extras
+# MC: alternativas separadas por ~ e índice da correta (o jogo usa só perguntas de múltipla escolha)
+MC|1|FUTEBOL|FACIL|10|Quantas Copas do Mundo a seleção brasileira masculina já conquistou?|3~4~5~6|2
+MC|2|FUTEBOL|FACIL|10|Em qual clube o Neymar começou a carreira profissional?|Santos~São Paulo~Flamengo~Corinthians|0
+MC|3|FUTEBOL|FACIL|10|Quantos jogadores de cada time ficam em campo em uma partida de futebol, contando o goleiro?|9~10~11~12|2
+MC|4|FUTEBOL|MEDIO|10|Onde foi disputada a Copa do Mundo de 2002?|Alemanha~Coreia do Sul e Japão~Estados Unidos~França|1
+MC|5|FUTEBOL|FACIL|10|Qual país sediou a Copa do Mundo de 2014?|África do Sul~Brasil~Rússia~Alemanha|1
+MC|6|FUTEBOL|FACIL|10|Quantos minutos tem o tempo normal de uma partida de futebol, sem acréscimos?|45~60~90~120|2
+MC|7|FUTEBOL|MEDIO|10|Além do Santos, em qual clube o Pelé jogou profissionalmente?|Real Madrid~Barcelona~Boca Juniors~New York Cosmos|3
+MC|8|FUTEBOL|MEDIO|10|Em que país foi disputada a primeira Copa do Mundo, em 1930?|França~Itália~Uruguai~Brasil|2
+MC|9|FUTEBOL|DIFICIL|10|Quantas Copas do Mundo a Argentina havia conquistado até 2022, inclusive?|2~3~4~5|1
+MC|10|FUTEBOL|MEDIO|10|Qual seleção foi campeã da Copa do Mundo de 1994, nos Estados Unidos?|Argentina~Itália~Brasil~Alemanha|2
+MC|11|ROBOTICA|MEDIO|10|O que significa a sigla PID, usada em controle de robôs?|Programável-Industrial-Digital~Proporcional-Integral-Derivativo~Posição-Inércia-Direção~Potência-Intensidade-Desvio|1
+MC|12|ROBOTICA|FACIL|10|Que tipo de sensor um robô seguidor de linha costuma usar para enxergar a linha?|Microfone~Sensor de temperatura~Sensor infravermelho refletivo~Sensor de pressão|2
+MC|13|ROBOTICA|FACIL|10|Qual componente permite posicionar um eixo em um ângulo específico?|Resistor~Servomotor~LED~Capacitor|1
+MC|14|ROBOTICA|MEDIO|10|Qual é a tensão, em volts, do nível lógico alto em um Arduino Uno?|3,3~5~9~12|1
+MC|15|ROBOTICA|FACIL|10|Qual lei relaciona tensão, corrente e resistência elétrica?|Lei de Newton~Lei de Ohm~Lei de Faraday~Lei de Hooke|1
+MC|16|ROBOTICA|MEDIO|10|Qual motor gira em passos discretos, o que facilita controlar sua posição?|Motor de passo~Motor de combustão~Motor de arranque~Motor de indução|0
+MC|17|ROBOTICA|MEDIO|10|Qual componente é muito usado para inverter o sentido de rotação de um motor de corrente contínua?|Diodo Zener~Capacitor~LED~Ponte H|3
+MC|18|ROBOTICA|FACIL|10|Qual é a unidade de medida da resistência elétrica?|Volt~Ampère~Ohm~Watt|2
+MC|19|ROBOTICA|FACIL|10|Quantos bits tem um byte?|4~8~16~32|1
+MC|20|ROBOTICA|DIFICIL|10|Qual técnica controla a velocidade de um motor de corrente contínua variando a largura dos pulsos de tensão?|SPI~UART~I2C~PWM|3
+MC|21|FORMULA_SAE|FACIL|10|A Fórmula SAE é uma competição entre equipes formadas por quem?|Estudantes de engenharia~Times de futebol~Pilotos profissionais~Montadoras de automóveis|0
+MC|22|FORMULA_SAE|MEDIO|10|Como se chama a equipe de Fórmula SAE elétrica da UNICAMP?|Fórmula Verde~UNICAMP E-Racing~Campinas Voltage~Unicamp Turbo|1
+MC|23|FORMULA_SAE|FACIL|10|Quais tipos de prova existem nas competições de Fórmula SAE?|Apenas dinâmicas~Estáticas e dinâmicas~Apenas estáticas~Apenas de resistência|1
+MC|24|FORMULA_SAE|MEDIO|10|Qual é a distância da prova de aceleração (Acceleration) na Fórmula SAE?|400 metros~200 metros~75 metros~100 metros|2
+MC|25|FORMULA_SAE|MEDIO|10|O que significa a sigla BMS em um carro elétrico?|Basic Motor Setup~Battery Management System~Body Mass Sensor~Brake Monitoring System|1
+MC|26|FORMULA_SAE|DIFICIL|10|Como se chama a prova dinâmica mais longa, que testa a durabilidade e a eficiência do carro?|Acceleration~Skidpad~Endurance~Autocross|2
+MC|27|FORMULA_SAE|MEDIO|10|Quantos motores tem um carro elétrico 4WD com um motor para cada roda?|1~2~4~8|2
+MC|28|FORMULA_SAE|DIFICIL|10|O que significa a sigla VCU em um carro elétrico de competição?|Variable Clutch Unit~Voltage Conversion Unit~Vehicle Control Unit~Vertical Control Utility|2
+MC|29|FORMULA_SAE|DIFICIL|10|Qual é a potência máxima, em kW, permitida na saída do acumulador de um carro da Fórmula SAE Electric?|60~80~100~120|1
+MC|30|FORMULA_SAE|DIFICIL|10|Qual é a tensão máxima, em volts DC, permitida no sistema de tração de um carro da Fórmula SAE Electric?|400~500~600~800|2
+MC|31|CULTURA_GERAL|FACIL|10|Qual é a capital do Brasil?|Salvador~São Paulo~Brasília~Rio de Janeiro|2
+MC|32|CULTURA_GERAL|FACIL|10|Em que posição a Terra está a partir do Sol?|Primeiro planeta~Segundo planeta~Terceiro planeta~Quarto planeta|2
+MC|33|CULTURA_GERAL|FACIL|10|Quem pintou a Mona Lisa?|Leonardo da Vinci~Michelangelo~Vincent van Gogh~Pablo Picasso|0
+MC|34|CULTURA_GERAL|FACIL|10|Qual é o maior oceano do planeta?|Índico~Atlântico~Ártico~Pacífico|3
+MC|35|CULTURA_GERAL|MEDIO|10|Quantos estados tem o Brasil, sem contar o Distrito Federal?|24~25~26~27|2
+MC|36|CULTURA_GERAL|FACIL|10|Em qual cidade fica a UNICAMP?|São Paulo~Ribeirão Preto~Campinas~Sorocaba|2
+MC|37|CULTURA_GERAL|MEDIO|10|Quem escreveu o romance Dom Casmurro?|Machado de Assis~Monteiro Lobato~Clarice Lispector~José de Alencar|0
+MC|38|CULTURA_GERAL|FACIL|10|Qual é a raiz quadrada de 144?|11~12~13~14|1
+MC|39|CULTURA_GERAL|MEDIO|10|Qual elemento químico tem o símbolo Au?|Ouro~Prata~Alumínio~Argônio|0
+MC|40|CULTURA_GERAL|FACIL|10|O que é o Sol?|Um planeta~Um cometa~Uma estrela~Um satélite|2
