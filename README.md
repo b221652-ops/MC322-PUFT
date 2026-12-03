@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Puft!
 
 Quiz em Java para 1 a 4 jogadores, com personagens de poderes especiais.
