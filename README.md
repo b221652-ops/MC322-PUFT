@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Puft!
 
 Quiz em Java para 1 a 4 jogadores, com personagens de poderes especiais.
@@ -133,3 +134,7 @@ git tag v1.0.0 && git push origin v1.0.0
 
 Depois, no GitHub: **Releases → Draft a new release**, escolha a tag `v1.0.0` e publique. O link da release vai no
 Classroom. Se o repositório for privado, adicione os PEDs como membros.
+=======
+# MC322-PUFT
+Projeto final de MC322 do grupo formado por Beatriz Aimi, Giovana Dioz, Lucas Bueno e Pedro Magri
+>>>>>>> cfa30a5f1f3b531c2fbf3b9a6891efcd5913b3f8
